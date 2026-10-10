@@ -2,7 +2,7 @@
 
 | Version | Release date | Release notes |
 |---|---|---|
-| 1.0.4144.0 | 2026-09-30 | [Release notes](rel_notes.md) |
+| 1.0.4271.0 | 2026-10-10 | [Release notes](rel_notes.md) |
 
 - [Overview](overview.md)
 - [Getting started](get_start/README.md)
