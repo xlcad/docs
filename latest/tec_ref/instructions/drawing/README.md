@@ -8,6 +8,7 @@
 - [^^ELLIPSE](ellipse.md)
 - [^^LINE](line.md)
 - [^^PIE](pie.md)
+- [^^POINT](point.md)
 - [^^POLYGON](polygon.md)
 - [^^POLYLINE](polyline.md)
 - [^^RECT](rect.md)
